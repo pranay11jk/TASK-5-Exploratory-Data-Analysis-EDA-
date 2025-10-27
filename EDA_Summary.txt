@@ -1,0 +1,14 @@
+Titanic EDA — Key Findings
+--------------------------
+Rows: 891, Columns: 18
+Overall survival rate: 0.384
+
+1. Passenger class strongly relates to survival: Pclass=1 has the highest survival rate, Pclass=3 the lowest.
+2. Sex: Females have a much higher survival rate than males.
+3. Age: Younger passengers tend to survive more.
+4. Fare: Higher fare correlates with higher survival.
+5. FamilySize: Small families tended to survive better than large ones or singles.
+6. Cabin: Missing for many; those with cabins often survived more.
+7. Embarked: Port C passengers had slightly higher survival rates.
+
+All plots and CSV summaries are saved in the outputs folder.
