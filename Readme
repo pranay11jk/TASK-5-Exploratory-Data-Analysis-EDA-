@@ -1,0 +1,176 @@
+🛳️ Titanic Dataset — Exploratory Data Analysis (EDA)
+📄 Overview
+
+This project performs a complete step-by-step Exploratory Data Analysis (EDA) on the Titanic dataset to understand survival patterns based on passenger demographics, travel class, family structure, and other engineered features.
+The analysis uses Python (Pandas, Matplotlib, Seaborn) and includes data loading, cleaning, visualization, and interpretation.
+
+🧰 Tools & Libraries Used
+
+Python 3.10+
+
+Pandas – data manipulation
+
+NumPy – numerical operations
+
+Matplotlib / Seaborn – visualizations
+
+ReportLab – PDF report generation
+
+⚙️ Step-by-Step EDA Description
+Step 1: Load Data
+
+File used: titanic_preprocessed.csv
+
+Shape: (891, 18)
+
+Verified all column data types and non-null counts using df.info() and df.describe().
+
+Step 2: Missing Value Analysis
+
+Calculated missing counts and percentages for each column.
+
+Found:
+
+Cabin missing for 687 rows (77%)
+
+Deck missing for 77.1%
+
+Generated heatmap: missing_values_heatmap.png
+
+Step 3: Univariate Analysis (Categorical + Numeric)
+
+Plotted frequency counts for:
+
+Survived, Sex, Pclass, Embarked, Title, Deck, TicketPrefix
+
+Plotted histograms for:
+
+Age, Fare, SibSp, Parch, FamilySize
+
+Key Insights:
+
+Most passengers were in 3rd class.
+
+Males (577) outnumbered females (314).
+
+Majority fares < ₹50.
+
+Step 4: Value Counts Export
+
+Stored value count tables for each categorical variable:
+
+Example: value_counts_Sex.csv, value_counts_Embarked.csv, etc.
+
+Step 5: Survival Rate by Categorical Variables
+
+Survival rate by Sex:
+
+Female: 0.742
+
+Male: 0.189
+
+Survival rate by Pclass:
+
+1st Class: 0.63
+
+3rd Class: 0.24
+
+Survival rate by Embarked:
+
+C: 0.55, S: 0.34, Q: 0.39
+
+Plots saved in:
+survival_rate_by_Sex.png, survival_rate_by_Pclass.png, etc.
+
+Step 6: Boxplots (Numerical vs Survived)
+
+Compared distributions of Fare, Age, FamilySize, SibSp, and Parch between survivors and non-survivors.
+
+Key findings:
+
+Survivors had higher median fare (≈ ₹26 vs ₹10.5).
+
+Family sizes of 2 had higher survival chances.
+
+Step 7: Scatterplots
+
+Created scatterplots for:
+
+Age vs Fare (colored by Survived)
+
+FamilySize vs Fare (colored by Survived)
+
+Found that younger + higher fare passengers survived more.
+
+Step 8: Correlation Analysis
+
+Computed correlation matrix of numeric features.
+
+Strong positive correlation:
+
+FamilySize ↔ SibSp (0.79)
+
+Weak correlation between Age and Survived.
+
+Plot saved as: correlation_heatmap_numerical.png
+
+Step 9: Pairplot (Key Features)
+
+Visualized feature interactions between:
+
+Survived, Age, Fare, FamilySize, SibSp
+
+Pairplot shows clear clustering of survivors by higher fare and lower class.
+
+File: pairplot_key_features.png
+
+Step 10: Cross-tabulation (Survival by Class & Gender / Embarked)
+
+survival_rate_pclass_sex.csv
+
+survival_rate_embarked_pclass.csv
+
+Pclass	Female Survival	Male Survival
+1	0.968	0.369
+2	0.921	0.157
+3	0.500	0.135
+Step 11: Summary of Key Findings
+
+📊 Key Insights
+
+Passenger class strongly impacts survival — 1st class survived the most.
+
+Females had a much higher survival rate (74%) than males (19%).
+
+Younger passengers and higher fares correlate with higher survival.
+
+Family size of 2–3 improved chances; large families reduced it.
+
+Missing cabin data suggests many lower-class passengers lacked cabins.
+
+Embarked ‘C’ port passengers had slightly higher survival rates
+
+Overall Conclusion
+
+The analysis confirms strong social and economic bias in Titanic survival:
+
+Women and children in higher classes were prioritized.
+
+Socioeconomic status (Pclass and Fare) played a major role.
+
+Family connections offered moderate survival advantage.
+
+🧾 Deliverables
+File	Description
+titanic_eda_final.py	Complete EDA code (Steps 1–12)
+titanic_preprocessed.csv	Cleaned dataset
+Titanic_EDA_Report.pdf	Consolidated PDF report
+.png files	Plots of univariate, bivariate, correlation, scatter
+.csv files	Value counts, correlations, survival rates
+EDA_Summary.txt	Written summary
+README.md	Documentation file (this file)
+
+
+
+
+
